@@ -1,0 +1,263 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /* overflow: hidden; */
+}
+.css{
+    height: 80px;
+    width: 100%;
+    /* border: 2px solid black; */
+    overflow: hidden;
+    border-bottom: 1px solid rgb(141, 136, 136);
+}
+.css1 a{
+    text-decoration: none;
+    font-size: 15px;
+    margin-left: 20px;
+    position: relative;
+    top: 35px;
+    left: 220px; 
+    color: black;
+    opacity: 0.8;
+}
+
+.css2{
+   height: 5px;
+   width: 100px;
+    /* border: 2px solid black; */
+}
+.image{
+    height: 30px;
+    width: 150px;
+    margin-top: 35px;
+    margin-left: 60px;
+     /* border: 2px solid black; */
+}
+.css3{
+    display: flex;
+    background-color:transparent;
+    margin-left: 1200px;
+    margin-top: 5px;
+    overflow: hidden;
+    color: rgb(74, 73, 73);
+     /* border: 2px solid black; */
+}
+.css3 select{
+    display: flex;
+  border: none;
+  font-size:18px;
+  color: rgb(74, 74, 74);
+   /* border: 2px solid black; */
+}
+.css4{
+    /* border: 1px solid black; */
+    height: 85vh;
+    width: 100%;
+    background-image: url(https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Highlight-Surface-Laptop-AI-7Ed-Sapphire-MC001-3000x1682:VP4-1399x600);
+    overflow: hidden;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+button{
+    background-color: blue;
+    color: aliceblue;
+    border: 1px solid blue;
+    height: 60px;
+    width: 100px;
+}
+button:hover{
+    background-color: rgb(16, 4, 83);
+    border: 3px solid rgb(16,4,83);
+}
+.css5{
+    height: 20vh;
+    width: 25%;
+    /* border: 2px solid red; */
+    position: relative;
+    top: 100px;
+    left: 130px;
+    font-size: 17px;
+    overflow: hidden;
+}
+.css5 button{
+    height: 5vh;
+    width: 25%;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+.box12:hover{
+    transform: scale(1.2);
+
+}
+button:hover{
+    background-color: navy;
+    font-size: 17px;
+}
+i{
+    font-size: 18px;
+    padding: 10px;
+}
+i:hover{
+    font-size: 20px;
+}
+.css6{
+    /* border: 2px solid black; */
+    height: 10vh;
+    width: 100%;
+    
+}
+.css7{
+    height: 10vh;
+    width: 60%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    position: relative;
+    bottom: 90px;
+    left: 280px;
+}
+.box3 {
+    margin-left: 85px;
+}
+
+.box4 {
+    margin-left: 95px;
+}
+
+.box5 {
+    margin-left: 125px;
+}
+
+.box6 {
+    margin-left: 130px;
+}
+
+.section{
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 60vh;
+    width: 99.8%;
+    border: 2px solid transparent;
+}
+.section1{
+    height: 100%;
+    width: 20%;
+    border: 2px solid transparent;
+    box-shadow: 2px 1px 2px 1px gainsboro;
+    border-radius: 5px;
+}
+.section1 img{
+    
+    height: 45%;
+    width: 100%;
+    border: 2px transparent;
+    box-shadow: 2px 1px 2px 1px gainsboro;
+}
+.css8{
+    margin-left: 100px;
+    justify-content:space-around;
+    gap: 200px;
+}
+.write{
+    margin-left: 10px;
+}
+.btn{
+    position: relative;
+    bottom: 30px;
+    color: aliceblue;
+    background-color: rgb(14, 14, 103);
+    text-decoration: none;
+    font-size: 15px;
+    height: 35px;
+    width: 150px; 
+    margin-left: 10px; 
+    border: 2px solid rgb(10, 10, 139);
+}
+.css9{
+    display: flex;
+    /* border: 2px solid black; */
+    height: 80vh;
+    width: 90%;
+    position: relative;
+    top: 50px;
+    left: 75px;
+}
+.css10{
+    display: flex;
+    /* border: 2px solid black; */
+    height: 80vh;
+    width: 50%;
+}
+.css11{
+    color: aliceblue;
+    margin-top: 200px;
+    margin-left: 120px;
+    font-size: 20px;
+}
+.section2{
+    position: relative;
+    top: 150px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 60vh;
+    width: 99.8%;
+    border: 2px solid transparent;
+}
+.follow{
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    position: relative;
+    top: 200px;
+    left: 100px;
+    font-size: 20px;
+    /* border: 2px solid black; */
+    width: 400px;
+}
+.logo{
+    font-size: 60px;
+    height: 20px;
+    width: 890px;
+    display: inline;
+    /* border: 2px solid black; */
+}
+.last{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 100%;
+    /* border: 2px solid black; */
+    background-color:rgb(247, 244, 244);
+    color: black;
+    position: relative;
+    top: 250px;
+}
+.last1{
+    /* display: inline; */
+    /* justify-content: space-between; */
+    /* border: 2px solid black; */
+    height: 40vh;
+    width: 15%;
+    /* display: inline-block; */
+    margin-left: 4px;
+
+}
+.last2{
+    line-height: 40px;
+    color:grey;
+}
+
+
+
